@@ -1,8 +1,0 @@
----
-:dataminer_definition: qc_measurement_types
-:actions:
-- :url: "/masterfiles/quality/qc_measurement_types/$:id$"
-  :text: view
-  :icon: view-show
-  :title: View
-  :popup: true
